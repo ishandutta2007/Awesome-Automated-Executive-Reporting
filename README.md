@@ -138,20 +138,13 @@ A curated list of the best open-source automated executive reporting software, A
 
 ## SaaS / Hosted Platforms
 
-
-
-* [Palantir Reports & Slides (Foundry / AIP)](https://palantir.com) - Enterprise operational reporting suite inside Palantir Foundry that links live ontological data, charts, and AI narratives directly into auto-updating executive reports and slide decks.
-
-* [Gamma](https://gamma.app) - AI-powered presentation, document, and webpage generator that turns prompts, notes, or raw data into polished, interactive executive slide decks in seconds.
-
-* [Pitch](https://pitch.com) - Collaborative presentation software for fast-moving teams featuring AI deck generation, live analytics embeds, brand templates, and engagement tracking.
-
-* [Tome](https://tome.app) - AI-powered visual storytelling and presentation format engineered for executive narratives, sales pitches, and strategic briefings.
-
-* [Beautiful.ai](https://beautiful.ai) - Smart presentation platform featuring DesignerBot AI that automatically applies executive layout rules and visual hierarchy to slides and charts.
-
-* [Canva (Magic Design & Visual Suite)](https://canva.com) - All-in-one visual communication platform offering Magic Design, Magic Charts, and brand kits to turn text and spreadsheets into executive presentations and reports.
-
-* [Google Slides & Looker Studio (with Gemini)](https://google.com) - Cloud presentation and BI reporting suite enhanced with Gemini AI to synthesize slides from Docs/Drive and summarize Looker Studio dashboards.
-
-* [Microsoft PowerPoint & Power BI (with Copilot)](https://microsoft.com) - Enterprise presentation and BI platform integrated with Microsoft 365 Copilot to turn Word docs, Excel models, and Power BI reports into executive decks.
+| Platform | Description | Company Size (Valuation / Revenue) | Starting Tier Pricing | Free Tier / Trial Limits |
+| --- | --- | --- | --- | --- |
+| [Google Slides & Looker Studio (with Gemini)](https://google.com) | Cloud presentation and BI reporting suite enhanced with Gemini AI to synthesize slides from Docs/Drive and summarize Looker Studio dashboards. | ~$3.7T–$4.0T market cap (~$402.8B FY25 revenue) | Workspace Business Standard from $14/user/mo (annual) for Gemini in Slides; Looker Studio Pro $9/user/project/mo | Looker Studio: $0 forever (unlimited reports, individual ownership, 1 email schedule/report, no SLA); Workspace: 14-day free trial (no permanent free tier) |
+| [Microsoft PowerPoint & Power BI (with Copilot)](https://microsoft.com) | Enterprise presentation and BI platform integrated with Microsoft 365 Copilot to turn Word docs, Excel models, and Power BI reports into executive decks. | ~$3.5T–$3.66T market cap (~$281.7B FY25 revenue) | Power BI Pro $14/user/mo (annual) + Fabric Capacity from $262.80/mo (F2 PAYG) | No free trial for Power BI Copilot (requires paid Fabric capacity); Power BI Pro offers 60-day trial without Copilot |
+| [Palantir Reports & Slides (Foundry / AIP)](https://palantir.com) | Enterprise operational reporting suite inside Palantir Foundry that links live ontological data, charts, and AI narratives directly into auto-updating executive reports and slide decks. | ~$430B–$445B market cap (~$4.48B FY25 revenue) | AIP Developer Tier $0; Commercial/Enterprise via custom contract | AIP Developer Tier: $0 forever (no credit card, up to 5 users, 50 Ontology object types, shared sandbox compute/storage caps) |
+| [Canva (Magic Design & Visual Suite)](https://canva.com) | All-in-one visual communication platform offering Magic Design, Magic Charts, and brand kits to turn text and spreadsheets into executive presentations and reports. | ~$33B–$42B valuation (~$3.5B FY25 revenue / $4B ARR) | Canva Pro from $12/mo (billed annually at $144/yr) or $18/mo monthly | Free forever: 5 GB cloud storage, 1 Brand Kit (3 colors), metered AI credits, watermarks on Pro elements, no Background Remover or Magic Resize |
+| [Gamma](https://gamma.app) | AI-powered presentation, document, and webpage generator that turns prompts, notes, or raw data into polished, interactive executive slide decks in seconds. | $2.1B valuation ($100M+ ARR) | Plus from $9–$12/mo; Pro from $18–$25/mo | Free forever: 400 one-time AI credits (non-renewing), max 10 cards/slides per prompt, "Made with Gamma" watermark on exports |
+| [Pitch](https://pitch.com) | Collaborative presentation software for fast-moving teams featuring AI deck generation, live analytics embeds, brand templates, and engagement tracking. | ~$600M peak valuation (~$10M+ ARR) | Pro from $22–$25/user/mo; Business from $80–$100/mo | Free forever: up to 5 workspace members, unlimited presentations, 100 one-time AI credits (non-renewing), Pitch watermark on exports |
+| [Beautiful.ai](https://beautiful.ai) | Smart presentation platform featuring DesignerBot AI that automatically applies executive layout rules and visual hierarchy to slides and charts. | ~$250M–$500M est. valuation (~$13.5M+ ARR) | Pro from $12–$14.50/mo (billed annually) or $45 single-month pass | 14-day free trial only (no permanent free tier; credit card required upfront, full Pro features during trial, auto-renews) |
+| [Tome](https://tome.app) | AI-powered visual storytelling and presentation format engineered for executive narratives, sales pitches, and strategic briefings. | ~$300M peak valuation (~$18.8M est. revenue) | Historically $8–$16/mo (legacy AI presentation product discontinued) | Legacy AI presentation free tier discontinued (historically 500 one-time signup AI credits, ~15 credits per generation) |
